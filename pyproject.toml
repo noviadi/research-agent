@@ -1,0 +1,16 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "Multi-modal AI agent showcase using LangGraph, MCP, and Google Gemini"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastmcp>=2.10.6",
+    "google-genai>=1.28.0",
+    "gradio>=5.39.0",
+    "langchain-google-genai>=2.1.8",
+    "langchain-mcp-adapters>=0.1.9",
+    "langgraph>=0.6.2",
+    "wikipedia>=1.4.0",
+]
